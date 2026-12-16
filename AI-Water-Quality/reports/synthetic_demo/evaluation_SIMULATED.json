@@ -1,0 +1,79 @@
+{
+  "status": "SIMULATED ONLY — NOT REAL-WORLD PERFORMANCE",
+  "source_sha256": "365d298c511100d256917eef581fcbbd0a1e60605d933cfa160aa833907b0086",
+  "source_file": "data/correct_readings.csv",
+  "seed": "One real recording; 13 non-fault voltage rows; sensors uncalibrated. User confirmed file is intended as correct readings; no independent reference confirmation.",
+  "seed_rows_used": 13,
+  "features": [
+    "v_before",
+    "v_after",
+    "v_tds",
+    "v_ph"
+  ],
+  "classes": [
+    "synthetic_baseline_like",
+    "synthetic_turbidity_shift",
+    "synthetic_tds_shift",
+    "synthetic_ph_shift"
+  ],
+  "scenario_generation": "Baseline-like: small random voltage jitter. Turbidity-shift: arbitrary signed 0.25–1.0 V change on one turbidity input. TDS-shift: arbitrary positive 0.1–0.9 V change. pH-shift: arbitrary signed 0.25–1.0 V change. Values clipped to 0.011–4.99 V. These are invented changes, not validated faults or water-quality classes.",
+  "random_seed": 123456789,
+  "train_simulated_runs": 60,
+  "test_simulated_runs": 20,
+  "training_rows": 1920,
+  "test_rows": 640,
+  "confusion_matrix_rows_actual_columns_predicted": [
+    [
+      160,
+      0,
+      0,
+      0
+    ],
+    [
+      70,
+      90,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      160,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      160
+    ]
+  ],
+  "simulated_accuracy": 0.890625,
+  "warning": "Synthetic train/test runs share seed observations from one real session. Results only measure this invented generator, NOT independent sensor accuracy. No real test or deployment.",
+  "per_class": {
+    "synthetic_baseline_like": {
+      "precision": 0.6956521739130435,
+      "recall": 1,
+      "f1": 0.8205128205128205,
+      "support": 160
+    },
+    "synthetic_turbidity_shift": {
+      "precision": 1,
+      "recall": 0.5625,
+      "f1": 0.72,
+      "support": 160
+    },
+    "synthetic_tds_shift": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 160
+    },
+    "synthetic_ph_shift": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 160
+    }
+  }
+}

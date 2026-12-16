@@ -78,3 +78,16 @@ Turbidity uses an approximate two-point conversion. The default `TURB_CALIBRATED
 ## 📝 Measurement limits
 
 This is a prototype for observing filtration and sensor behavior. pH and TDS values are estimates, and turbidity readings depend on calibration. These readings alone do not establish whether water is safe to drink.
+
+## Updated website and integrated project
+
+The [AI-Water-Quality](AI-Water-Quality/GITHUB_PACKAGE.md) folder contains the
+updated Arduino sketch, Aqua Flow website, calibration and collection guides,
+and a simulation-only Decision Tree demonstration. Open
+[website/dist/index.html](AI-Water-Quality/website/dist/index.html) locally; see
+the [website instructions](AI-Water-Quality/website/README.md) for live USB
+requirements. The original sketch above remains available.
+
+The Decision Tree demo uses generated voltage patterns and does not establish
+real-world accuracy or drinking-water safety. Physical calibration and
+independent validation are pending.

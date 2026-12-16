@@ -1,0 +1,94 @@
+{
+  "status": "SIMULATION ONLY - DO NOT DEPLOY",
+  "features": [
+    "v_before",
+    "v_after",
+    "v_tds",
+    "v_ph"
+  ],
+  "classes": [
+    "synthetic_baseline_like",
+    "synthetic_turbidity_shift",
+    "synthetic_tds_shift",
+    "synthetic_ph_shift"
+  ],
+  "model": {
+    "feature": "v_tds",
+    "index": 2,
+    "threshold": 0.07196076195472852,
+    "left": {
+      "feature": "v_ph",
+      "index": 3,
+      "threshold": 1.1795205390981864,
+      "left": {
+        "label": 3,
+        "counts": [
+          0,
+          0,
+          0,
+          251
+        ]
+      },
+      "right": {
+        "feature": "v_ph",
+        "index": 3,
+        "threshold": 1.4389166641471907,
+        "left": {
+          "feature": "v_after",
+          "index": 1,
+          "threshold": 3.155147575407382,
+          "left": {
+            "label": 1,
+            "counts": [
+              0,
+              122,
+              0,
+              0
+            ]
+          },
+          "right": {
+            "feature": "v_after",
+            "index": 1,
+            "threshold": 3.4199155740690417,
+            "left": {
+              "label": 0,
+              "counts": [
+                480,
+                238,
+                0,
+                0
+              ]
+            },
+            "right": {
+              "label": 1,
+              "counts": [
+                0,
+                120,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "right": {
+          "label": 3,
+          "counts": [
+            0,
+            0,
+            0,
+            229
+          ]
+        }
+      }
+    },
+    "right": {
+      "label": 2,
+      "counts": [
+        0,
+        0,
+        480,
+        0
+      ]
+    }
+  }
+}

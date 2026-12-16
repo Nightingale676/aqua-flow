@@ -1,0 +1,10 @@
+﻿{
+  "source": "",
+  "label_definition": "",
+  "independent_labels": false,
+  "units": {"ph": "pH", "tds_mg_l": "mg/L", "turbidity_ntu": "NTU"},
+  "reference_methods": "",
+  "license": "",
+  "calibration_ids": [],
+  "collection_dates": ""
+}

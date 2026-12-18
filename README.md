@@ -23,6 +23,15 @@ Aqua Flow is an Arduino project that compares water turbidity before and after f
 - Active-LOW relay module, pump, and suitable pump power supply.
 - Filtration assembly, tubing, and connecting wires.
 
+## 🧪 Multi-layer filtration media
+
+* Gravel to trap large debris and prevent clogging in lower layers.
+* Coarse sand to filter out medium-sized suspended particles and silt.
+* Fine sand to capture smaller sediments and reduce visible turbidity.
+* Activated carbon to adsorb dissolved impurities, odor, and discoloration.
+* Cotton as a final polishing layer to catch fine particles and hold the media in place.
+* Tubing and inlet/outlet chambers connecting the column to the sensors.
+
 ## 🔌 Pin connections
 
 | Component signal | Arduino pin |

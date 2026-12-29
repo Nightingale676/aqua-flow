@@ -31,6 +31,7 @@ Aqua Flow is an Arduino project that compares water turbidity before and after f
 * Activated carbon to adsorb dissolved impurities, odor, and discoloration.
 * Cotton as a final polishing layer to catch fine particles and hold the media in place.
 * Tubing and inlet/outlet chambers connecting the column to the sensors.
+* The filtration media should be cleaned or replaced as needed to maintain performance.
 
 ## 🔌 Pin connections
 
